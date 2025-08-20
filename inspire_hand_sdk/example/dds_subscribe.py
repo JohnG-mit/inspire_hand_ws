@@ -64,7 +64,7 @@ import sys
 from inspire_sdkpy import qt_tabs,inspire_sdk,inspire_hand_defaut
 # import inspire_sdkpy
 if __name__ == "__main__":
-    ddsHandler = DDSHandler(LR='r')
+    ddsHandler = DDSHandler(LR='r', sub_touch=False)
     # ddsHandler = DDSHandler(LR='l')
 
     app = qt_tabs.QApplication(sys.argv)
